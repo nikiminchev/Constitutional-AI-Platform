@@ -66,6 +66,10 @@ flowchart TB
 - [Attribution](ATTRIBUTION.md)
 - [Rights and licensing note](RIGHTS_AND_LICENSING.md)
 
+## License and reuse
+
+**All Rights Reserved. No open-source license is granted.** No `LICENSE` file is included intentionally. Viewing this repository or using GitHub platform features does not grant a general right to copy, modify, redistribute, or commercially exploit its materials. See [Rights and licensing](RIGHTS_AND_LICENSING.md) for the full notice.
+
 ## What this project is — and is not
 
 **It is:** a proposal for a modular, provider-independent AI environment with separable models, constitutional modules, and isolated execution contexts.
