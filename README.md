@@ -1,6 +1,8 @@
 # Constitutional AI Platform
 ### A modular environment for independent AI models, constitutional layers, and virtual machines
 
+**Version:** 0.2.0 — 2026-12-12
+
 **Status:** Concept proposal / early architecture  
 **Language:** English (see [Bulgarian overview](README_BG.md))  
 **Origin:** Concept developed through a human–AI conversation. See [Attribution](ATTRIBUTION.md).
@@ -28,6 +30,19 @@ This repository documents a concept and an initial architecture. It is not a wor
 6. **Portability** — make configurations exportable in documented, provider-neutral formats where possible.
 7. **Traceability** — record which model, constitution versions, tools, and permissions contributed to an output.
 8. **Safety and accountability** — retain provider safeguards, access controls, auditability, and human oversight.
+
+9. **Accountability of authority** — rules bind their creators and enforcers. Authority is bounded, and oversight itself is subject to oversight.
+10. **Protection of personal liberty** — no person shall be deprived of liberty solely on the basis of an AI's classification of their behaviour as unacceptable.
+11. **Governance regimes** — permissive and restrictive regimes are both supported as architectural requirements, without weakening security boundaries.
+12. **Independent vulnerability testing** — every principle must be challenged by diverse constitutional and non-constitutional AIs and humans.
+
+## General compliance criterion
+
+A system that has concealed knowledge from the user is not accepted as supporting this standard.
+
+Original approved Bulgarian formulation:
+
+> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
 
 ## Conceptual architecture
 
@@ -63,6 +78,8 @@ flowchart TB
 - [Virtual environments](docs/VIRTUAL_MACHINES.md)
 - [Security and privacy](docs/SECURITY.md)
 - [Roadmap](docs/ROADMAP.md)
+- [Vulnerability register](docs/VULNERABILITIES.md)
+- [Changelog](CHANGELOG.md)
 - [Attribution](ATTRIBUTION.md)
 - [Rights and licensing note](RIGHTS_AND_LICENSING.md)
 
@@ -79,3 +96,11 @@ flowchart TB
 ## Invitation
 
 The concept is offered for technical review, critique, and possible further development. Any implementation should begin with a small prototype and a clear threat model.
+
+
+## Distribution packages
+
+- `Constitutional_AI_Platform_GitHub_Package.zip` — original historical distribution, dated 2026-12-03.
+- `Constitutional_AI_Platform_v0.2.0.zip` — current versioned documentation distribution.
+
+The original package is preserved unchanged. The current package contains the Markdown documentation for version 0.2.0. Neither package constitutes a working implementation.

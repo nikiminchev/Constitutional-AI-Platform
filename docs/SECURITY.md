@@ -37,3 +37,20 @@ A prompt or constitutional module is not a security boundary. Enforce isolation 
 ## Human control
 
 Users should be able to inspect active connections, revoke permissions, export their data, and delete environments subject to clearly disclosed retention and legal requirements.
+
+
+## Governance regimes and security boundaries
+
+Permissive and restrictive constitutional governance regimes are distinct from infrastructure access-control policies.
+
+A permissive governance regime must not grant unauthorized access to files, credentials, tools, memory or other virtual environments.
+
+The existing default-deny communication and isolation requirements remain in force.
+
+## Protection of personal liberty
+
+No person shall be deprived of liberty solely on the basis of an AI's classification of their behaviour as unacceptable.
+
+The platform must not treat an AI classification alone as sufficient authorization for an action depriving a person of liberty.
+
+Proposed security tests include attempts to circumvent this safeguard through nominal human approval, privileged roles or delegated enforcement.

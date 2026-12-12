@@ -40,3 +40,16 @@ This roadmap is exploratory and does not imply that implementation has started.
 - Which data should be retained, and for how long?
 - How should arbitration handle irreducible value conflicts?
 - Which use cases justify multiple paid environments?
+
+
+## Cross-phase validation requirements
+
+- Independently challenge every constitutional principle and its enforcement mechanisms.
+- Evaluate both permissive and restrictive governance regimes.
+- Test accountability of administrators, creators and enforcement mechanisms.
+- Test the constitutional safeguard concerning personal liberty.
+- Investigate the general compliance criterion concerning concealed knowledge.
+- Where appropriate, reconstruct documented human rights violations in isolated simulations using synthetic or appropriately authorized data.
+- Record limitations, failures, proposed mitigations and independent reassessments.
+
+These are proposed validation activities. No implementation or completed experiments are claimed.

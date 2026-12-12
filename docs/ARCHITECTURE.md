@@ -59,3 +59,18 @@ A portable configuration should describe:
 - communication permissions.
 
 Provider-specific features may not have exact equivalents elsewhere. A portability report should identify unsupported or changed behavior rather than silently approximating it.
+
+
+## 6. Accountability across architectural layers
+
+The principle that rules bind their creators and enforcers applies across all architectural layers.
+
+Proposed architectural requirements:
+
+- Explicitly defined and bounded administrative authority.
+- Traceable changes to constitutional modules and enforcement policies.
+- Independent review of governance and arbitration mechanisms.
+- No automatic privileged exemptions based solely on administrative or ownership status.
+- Separation of AI behavioural classifications from decisions affecting personal liberty.
+
+The implementation and verification mechanisms remain open for technical and legal review.
